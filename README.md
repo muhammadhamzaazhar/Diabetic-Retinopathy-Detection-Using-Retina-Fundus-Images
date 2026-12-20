@@ -13,6 +13,9 @@ Deep learning models that grade diabetic retinopathy (DR) from a single retinal 
 
 From grade 2 (Moderate) upwards, the patient should be referred to an eye specialist.
 
+<img width="1337" height="679" alt="image" src="https://github.com/user-attachments/assets/dec56be1-f6d9-4e8f-a0e9-ec1c20643dd3" />
+
+
 **All notebooks (with outputs) are on Kaggle:** [Kaggle Notebook Collection](https://www.kaggle.com/work/collections/19336612)
 
 ---
